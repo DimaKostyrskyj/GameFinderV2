@@ -1,0 +1,12 @@
+{
+  "name": "game-finder-ai",
+  "version": "1.0.0",
+  "description": "AI-powered game discovery platform with DeepSeek",
+  "scripts": {
+    "dev": "cd backend && python server.py",
+    "build": "echo 'No build process needed'"
+  },
+  "keywords": ["games", "ai", "deepseek", "recommendations"],
+  "author": "Your Name",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+# GameFinder AI Backend
+
+Backend for AI-powered game discovery platform using DeepSeek API.
+
+## Features
+- DeepSeek AI integration
+- Game recommendation engine
+- FastAPI backend
+- Railway deployment ready
